@@ -115,7 +115,9 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+  Inverting amplifier
+  <img width="537" height="436" alt="image" src="https://github.com/user-attachments/assets/d4cf97d9-0571-4b40-a05d-e03cdd494675" />
+
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
