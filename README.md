@@ -101,6 +101,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="70874" src="https://github.com/user-attachments/assets/72fe47d8-ec8e-452d-877d-08f4dc84a543" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
