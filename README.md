@@ -85,10 +85,14 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1600" height="1080" alt="70867" src="https://github.com/user-attachments/assets/9f66241d-05db-42f6-b18a-fe74172c387c" />
 
 
-  **TABULATION:**
- 
+**TABULATION:**
+<img width="1570" height="496" alt="TAB 1" src="https://github.com/user-attachments/assets/dbcbca3f-ab0a-4615-9971-7b494163f89d" />
+
 
 **MODEL CALCULATION:**
+<img width="1583" height="494" alt="70885" src="https://github.com/user-attachments/assets/1b009dfb-1fc3-4b36-9461-37eaf9344f60" />
+
+**GRAPH**
 <img width="1200" height="1600" alt="70875" src="https://github.com/user-attachments/assets/95930f22-8a92-44ad-9ed8-ca353783a71c" />
 
 **NON INVERTING AMPLIFIER:**
@@ -100,7 +104,13 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1599" height="1112" alt="70870" src="https://github.com/user-attachments/assets/526dd5e7-2356-4f61-93a6-c23f86c4d5f8" />
 
 
-  **TABULATION:**
+**TABULATION:**
+<img width="1599" height="686" alt="TAB" src="https://github.com/user-attachments/assets/fba94aa8-d883-40ea-8817-c0ed3241ad01" />
+
+**MODEL CALCULATION**
+<img width="1582" height="442" alt="70886" src="https://github.com/user-attachments/assets/4df845ac-86ec-446c-857f-d92e7fb785c0" />
+
+**GRAPH**  
 <img width="1200" height="1600" alt="70874" src="https://github.com/user-attachments/assets/72fe47d8-ec8e-452d-877d-08f4dc84a543" />
 
   **DIFFERENTIAL AMPLIFIER:**
@@ -113,6 +123,12 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **TABULATION:**
+<img width="1600" height="506" alt="TAB" src="https://github.com/user-attachments/assets/6be4d444-6b1c-42df-9b97-8f793e9e6088" />
+
+  **MODEL CALCULATION**
+<img width="1599" height="531" alt="70887" src="https://github.com/user-attachments/assets/849e5fcc-c640-42a4-8b0b-0834754872d5" />
+
+  **GRAPH**
 <img width="1200" height="1600" alt="70873" src="https://github.com/user-attachments/assets/cba730b6-78a0-4e1c-86ce-0cec9083e966" />
 
 **LT-SPICE Tool:PROCEDURE:**
